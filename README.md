@@ -4,8 +4,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=harshkum99&label=Profile%20views&color=0e75b6&style=flat" alt="harshkum99" /> </p>
 
-- 🔭 Currently building **@Dappunk**
-
 - 💬 Ask me about **Flutter, DART, UI**
 
 - 💼 Previously <br/>
